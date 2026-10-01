@@ -1,18 +1,46 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\Mahdi\\source\\repos\\castiel\\",
+  "WorkspaceRootPath": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\",
   "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\editorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:editorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\documentation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:documentation.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:config.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
     {
       "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\templates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:templates.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\sdkbirdge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:sdkbirdge.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\rivalry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:rivalry.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\editorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:editorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -26,41 +54,130 @@
           "Children": [
             {
               "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\castiel\\Program.cs",
-              "RelativeDocumentMoniker": "Program.cs",
-              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\castiel\\Program.cs",
-              "RelativeToolTip": "Program.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAAgwCQAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 1,
+              "Title": "Documentation.cs",
+              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\Documentation.cs",
+              "RelativeDocumentMoniker": "Documentation.cs",
+              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\Documentation.cs",
+              "RelativeToolTip": "Documentation.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABUAAAATAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T00:13:34.349Z",
+              "WhenOpened": "2026-10-01T01:01:17.317Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "Templates.cs",
-              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\castiel\\Templates.cs",
-              "RelativeDocumentMoniker": "Templates.cs",
-              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\castiel\\Templates.cs",
-              "RelativeToolTip": "Templates.cs",
-              "ViewState": "AgIAAHgAAAAAAAAAAAAswJ0AAAAAAAAAAAAAAA==",
+              "Title": "EditorForm.cs",
+              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\EditorForm.cs",
+              "RelativeDocumentMoniker": "EditorForm.cs",
+              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\EditorForm.cs",
+              "RelativeToolTip": "EditorForm.cs",
+              "ViewState": "AgIAADsCAAAAAAAAAAAUwKwCAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T00:07:43.849Z",
+              "WhenOpened": "2026-10-01T01:00:13.405Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\castiel\\MainForm.cs",
-              "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\castiel\\MainForm.cs",
-              "RelativeToolTip": "MainForm.cs",
-              "ViewState": "AgIAAIAAAAAAAAAAAAAswKMAAABQAAAAAAAAAA==",
+              "DocumentIndex": 8,
+              "Title": "EditorForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\EditorForm.cs",
+              "RelativeDocumentMoniker": "EditorForm.cs",
+              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\EditorForm.cs [Design]",
+              "RelativeToolTip": "EditorForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-02-04T00:07:34.642Z",
+              "WhenOpened": "2026-10-01T01:00:11.611Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "MainForm.cs",
+              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\MainForm.cs",
+              "RelativeToolTip": "MainForm.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T00:53:48.732Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\MainForm.cs [Design]",
+              "RelativeToolTip": "MainForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T00:53:43.318Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Templates.cs",
+              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\Templates.cs",
+              "RelativeDocumentMoniker": "Templates.cs",
+              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\Templates.cs",
+              "RelativeToolTip": "Templates.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAANsDAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T00:53:32.449Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T00:53:28.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Config.cs",
+              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\Config.cs",
+              "RelativeDocumentMoniker": "Config.cs",
+              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\Config.cs",
+              "RelativeToolTip": "Config.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T00:53:23.74Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "SDKBirdge.cs",
+              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\SDKBirdge.cs",
+              "RelativeDocumentMoniker": "SDKBirdge.cs",
+              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\SDKBirdge.cs",
+              "RelativeToolTip": "SDKBirdge.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T00:53:20.213Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Rivalry.cs",
+              "DocumentMoniker": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\Rivalry.cs",
+              "RelativeDocumentMoniker": "Rivalry.cs",
+              "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\Rivalry.cs",
+              "RelativeToolTip": "Rivalry.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-10-01T00:53:17.192Z",
               "EditorCaption": ""
             }
           ]

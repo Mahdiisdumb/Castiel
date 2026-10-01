@@ -1,9 +1,4 @@
-using System;
-using System.IO;
-using System.Linq;
-using System.Windows.Forms;
 using Microsoft.VisualBasic; // for InputBox
-using System.Drawing;
 
 namespace Castiel
 {
@@ -127,7 +122,7 @@ namespace Castiel
                     return;
                 }
 
-            string dir = Path.Combine(Config.SDSGPath, "src", "pai", "assets", gameName);
+            string dir = Path.Combine(Config.SDSGPath, "src", "pai", "assets", "Games", "games", gameName);
             if (Directory.Exists(dir))
             {
                 MessageBox.Show("That game already exists.");
