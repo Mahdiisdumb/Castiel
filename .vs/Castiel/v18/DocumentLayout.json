@@ -35,11 +35,11 @@
       "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\editorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|C:\\Users\\Mahdi\\source\\repos\\Castiel\\editorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:editorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|c:\\users\\mahdi\\source\\repos\\castiel\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|C:\\Users\\Mahdi\\source\\repos\\Castiel\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{124C0189-B2A6-29B4-4B08-554A9951E8FB}|Castiel.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
@@ -62,8 +62,7 @@
               "RelativeToolTip": "Documentation.cs",
               "ViewState": "AgIAAP8FAAAAAAAAAAAswAMGAAAJAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T01:01:17.317Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-01T01:01:17.317Z"
             },
             {
               "$type": "Document",
@@ -87,8 +86,7 @@
               "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\EditorForm.cs [Design]",
               "RelativeToolTip": "EditorForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T01:00:11.611Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-10-01T01:00:11.611Z"
             },
             {
               "$type": "Document",
@@ -112,8 +110,7 @@
               "ToolTip": "C:\\Users\\Mahdi\\source\\repos\\Castiel\\MainForm.cs [Design]",
               "RelativeToolTip": "MainForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T00:53:43.318Z",
-              "EditorCaption": " [Design]"
+              "WhenOpened": "2026-10-01T00:53:43.318Z"
             },
             {
               "$type": "Document",
@@ -125,8 +122,7 @@
               "RelativeToolTip": "Templates.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAIAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T00:53:32.449Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-01T00:53:32.449Z"
             },
             {
               "$type": "Document",
@@ -138,8 +134,7 @@
               "RelativeToolTip": "Program.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T00:53:28.284Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-01T00:53:28.284Z"
             },
             {
               "$type": "Document",
@@ -151,8 +146,7 @@
               "RelativeToolTip": "Config.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T00:53:23.74Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-01T00:53:23.74Z"
             },
             {
               "$type": "Document",
@@ -164,8 +158,7 @@
               "RelativeToolTip": "SDKBirdge.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T00:53:20.213Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-01T00:53:20.213Z"
             },
             {
               "$type": "Document",
@@ -177,8 +170,7 @@
               "RelativeToolTip": "Rivalry.cs",
               "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-10-01T00:53:17.192Z",
-              "EditorCaption": ""
+              "WhenOpened": "2026-10-01T00:53:17.192Z"
             }
           ]
         }
